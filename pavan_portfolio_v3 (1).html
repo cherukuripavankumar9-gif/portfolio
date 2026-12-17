@@ -486,7 +486,7 @@ footer em{color:var(--a1);font-style:normal;}
           <div>&nbsp;&nbsp;<span class="ts">"name"</span><span class="to">:</span> <span class="ts">"Pavan Kumar"</span>,</div>
           <div>&nbsp;&nbsp;<span class="ts">"degree"</span><span class="to">:</span> <span class="ts">"B.Tech ISE"</span>,</div>
           <div>&nbsp;&nbsp;<span class="ts">"batch"</span><span class="to">:</span> <span class="ts">"2025–2029"</span>,</div>
-          <div>&nbsp;&nbsp;<span class="ts">"skills"</span><span class="to">:</span> [<span class="ts">"C"</span>, <span class="ts">"Python"</span>],</div>
+          <div>&nbsp;&nbsp;<span class="ts">"skills"</span><span class="to">:</span> [<span class="ts">"C"</span>, <span class="ts">"C++"</span>, <span class="ts">"Python"</span>],</div>
           <div>&nbsp;&nbsp;<span class="ts">"certs"</span><span class="to">:</span> <span class="tn">3</span>,</div>
           <div>&nbsp;&nbsp;<span class="ts">"projects"</span><span class="to">:</span> <span class="tn">3</span>,</div>
           <div>&nbsp;&nbsp;<span class="ts">"open_to"</span><span class="to">:</span> <span class="ts">"internships"</span></div>
@@ -531,7 +531,7 @@ footer em{color:var(--a1);font-style:normal;}
         </div>
       </div>
       <div class="about-body rv" style="transition-delay:.12s">
-        <p>I'm Pavan Kumar, a fresher B.Tech student in Information Science and Engineering at Reva University (2025–2029). Passionate about software development, I'm actively building strong foundations in C programming and Python.</p>
+        <p>I'm Pavan Kumar, a fresher B.Tech student in Information Science and Engineering at Reva University (2025–2029). Passionate about software development, I'm actively building strong foundations in C, C++, and Python.</p>
         <p>I recently completed mini projects spanning machine learning, IoT simulation, and graphics programming — demonstrating that I apply theory to real problems early in my journey. These projects reflect my curiosity and drive to learn by building.</p>
         <p>I hold three Python data science certifications and carry a quick-learning mindset into every task. I'm looking for opportunities — internships, open-source contributions, or collaborative projects — where I can contribute and grow alongside experienced developers.</p>
         <div class="trait-pills">
@@ -584,6 +584,17 @@ footer em{color:var(--a1);font-style:normal;}
         <div class="sk-tags">
           <span class="stag">Pointers</span><span class="stag">Arrays</span><span class="stag">Functions</span>
           <span class="stag">File I/O</span><span class="stag">Structs</span><span class="stag">Memory Mgmt</span>
+        </div>
+      </div>
+      <div class="sk-card rv" style="transition-delay:.05s">
+        <div class="sk-head">
+          <div class="sk-ico ico-b">⚙️</div>
+          <div><div class="sk-nm">C++ Programming</div><div class="sk-lv">// Beginner–Intermediate</div></div>
+        </div>
+        <div class="sk-track"><div class="sk-fill fill-b" data-w="60"></div></div>
+        <div class="sk-tags">
+          <span class="stag">OOP</span><span class="stag">Classes &amp; Objects</span><span class="stag">STL</span>
+          <span class="stag">Inheritance</span><span class="stag">Polymorphism</span>
         </div>
       </div>
       <div class="sk-card rv" style="transition-delay:.1s">
@@ -806,7 +817,7 @@ const cio=new IntersectionObserver(es=>{
   if(es[0].isIntersecting){
     cnt(document.getElementById('cn1'),3,900);
     cnt(document.getElementById('cn2'),3,900);
-    cnt(document.getElementById('cn3'),2,900);
+    cnt(document.getElementById('cn3'),3,900);
     cio.disconnect();
   }
 },{threshold:.5});
@@ -814,7 +825,7 @@ const hs=document.querySelector('.h-stats');
 if(hs)cio.observe(hs);
 
 /* ── TYPING EFFECT ── */
-const phrases=['C Programming Enthusiast.','Python Developer.','Data Science Learner.','Fresher · Open to Internships.','Problem Solver & Builder.'];
+const phrases=['C & C++ Enthusiast.','Python Developer.','Data Science Learner.','Fresher · Open to Internships.','Problem Solver & Builder.'];
 let pi=0,ci=0,deleting=false;
 const tl=document.getElementById('tline');
 const type=()=>{
